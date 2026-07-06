@@ -62,14 +62,14 @@
         </section>
 
         <section class="task-form">
-            <textarea class="task-textarea" placeholder="Tulis tugas..."></textarea>
+            <textarea id="task-input" class="task-textarea" placeholder="Your Task..."></textarea>
 
             <div class="date-area">
                 <h2>Task Date</h2>
-                <input class="date-input" type="date" value="2026-06-24">
+                <input id="task-date" class="date-input" type="date" value="2026-06-24">
             </div>
 
-            <div class="priority-area">
+            <div class="priority-area" id="task-priority">
                 <h2>Priority</h2>
 
                 <div class="priority-options">
@@ -90,7 +90,7 @@
                 </div>
             </div>
 
-            <button class="submit-button" type="button">Submit</button>
+            <button id="add-task-button" class="submit-button" type="button">Submit</button>
         </section>
 
         <section class="task-board">
