@@ -230,6 +230,8 @@ input {
 }
 
 .task-panel > h2 {
+    width: calc(100% - 16px);
+    min-width: 824px;
     margin: 8px 8px 0;
     padding: 12px 28px;
     color: #084298;
@@ -244,6 +246,8 @@ input {
     align-items: center;
     justify-content: space-between;
     gap: 16px;
+    width: calc(100% - 40px);
+    min-width: 800px;
     margin: 10px 20px 0;
     padding: 12px 16px;
     color: #084298;
@@ -256,6 +260,7 @@ input {
 
 .task-table {
     width: 100%;
+    min-width: 840px;
     border-collapse: collapse;
     font-size: 20px;
 }
@@ -455,6 +460,14 @@ input {
     }
 
     .task-table {
-        min-width: 640px;
+        min-width: 720px;
+    }
+
+    .task-panel > h2 {
+        min-width: 704px;
+    }
+
+    .table-filter {
+        min-width: 680px;
     }
 }

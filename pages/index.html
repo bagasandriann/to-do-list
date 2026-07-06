@@ -55,7 +55,7 @@
                 <div class="info-content">
                     <h2>Time</h2>
                     <div class="info-detail">
-                        <p>Wednesday, 24 June 2026</p>
+                        <p id="current-time"></p>
                     </div>
                 </div>
             </div>
@@ -102,7 +102,7 @@
                     <input id="todo-date" class="date-input" type="date" value="2026-06-24">
                 </div>
 
-                <table class="task-table">
+                <table id="to-do-table" class="task-table">
                     <thead>
                         <tr>
                             <th class="check-cell"><input type="checkbox" aria-label="Select all todo tasks"></th>
@@ -112,22 +112,14 @@
                             <th>Action</th>
                         </tr>
                     </thead>
-                    <tbody>
-                        <tr>
-                            <td class="check-cell"><input type="checkbox" aria-label="Mark task as done"></td>
-                            <td>Membuat desain UI dashboard</td>
-                            <td>24 Jun 2026</td>
-                            <td><span class="badge badge-high">High</span></td>
-                            <td><button class="delete-button" type="button">Delete</button></td>
-                        </tr>
-                    </tbody>
+                    <tbody id="to-do-table-body"></tbody>
                 </table>
             </article>
 
             <article class="task-panel">
                 <h2>DONE</h2>
 
-                <table class="task-table">
+                <table id="done-table" class="task-table">
                     <thead>
                         <tr>
                             <th class="check-cell"><input type="checkbox" checked aria-label="Completed task"></th>
