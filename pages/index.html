@@ -126,21 +126,14 @@
                             <th>Task</th>
                             <th>Date</th>
                             <th>Priority</th>
+                            <th>Action</th>
                         </tr>
                     </thead>
-                    <tbody>
-                        <tr class="done-row">
-                            <td class="check-cell"><input type="checkbox" checked aria-label="Completed task"></td>
-                            <td>Setup project repository</td>
-                            <td>23 Jun 2026</td>
-                            <td><span class="badge badge-low">Low</span></td>
-                            <td></td>
-                        </tr>
-                    </tbody>
+                    <tbody id="done-table-body"></tbody>
                 </table>
 
                 <div class="delete-all-wrapper">
-                    <button class="delete-all-button" type="button">Delete All</button>
+                    <button id="delete-all-button" class="delete-all-button" type="button">Delete All</button>
                 </div>
             </article>
         </section>
